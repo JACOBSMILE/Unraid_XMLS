@@ -27,7 +27,7 @@ Features&#xD;
   <Category>GameServers:</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/DaBeast893/Unraid-CA-XMLs/master/Terraria-TModLoader.xml</TemplateURL>
-  <Icon>https://www.tmodloader.net/assets/img/tModLoaderLogo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/JACOBSMILE/Unraid_XMLS/master/images/tmodloader1.4-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
